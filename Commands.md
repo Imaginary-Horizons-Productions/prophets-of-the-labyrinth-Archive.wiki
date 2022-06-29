@@ -22,6 +22,10 @@ Use these commands to look up information about Prophets of the Labyrinth!
 Get information about Prophets of the Labyrinth v0.8.0
 #### topic
 The topic/page of information
+### /armory
+Look up the stats on a type of equipment
+#### equipment-name
+The name of the equipment (case-sensitive)
 ### /commands
 List PotL's slash commands
 ### /stats
