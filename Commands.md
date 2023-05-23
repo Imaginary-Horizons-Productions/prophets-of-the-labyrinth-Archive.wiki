@@ -26,6 +26,10 @@ The topic/page of information
 Look up the stats on a type of equipment
 #### equipment-name
 The name of the equipment (case-sensitive)
+### /consumable-info
+Look up the info on a consumable
+#### consumable-name
+The name of the consumable (case-sensitive)
 ### /commands
 List PotL's slash commands
 ### /stats
