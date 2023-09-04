@@ -10,12 +10,12 @@ Invite a friend to an adventure
 The user's mention
 ### /party-stats
 Get info about the current adventure
-### /delver-stats
+### /inspect-self
 Get your adventure-specific stats for the thread's adventure
 ### /ping
 Remind delvers to input their vote or move
 ### /give-up
-Lets the adventure leader end the adventure
+Ends the adventure
 ## Informational Commands
 Use these commands to look up information about Prophets of the Labyrinth!
 ### /manual
