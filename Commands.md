@@ -14,6 +14,8 @@ Get info about the current adventure
 Get your adventure-specific stats for the thread's adventure
 ### /ping
 Remind delvers to input their vote or move
+### /regenerate
+Regenerate the current room message for an adventure
 ### /give-up
 Ends the adventure
 ## Informational Commands
